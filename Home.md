@@ -1,6 +1,6 @@
 # _elearn.js_ Wiki
 
-Here we will present explanations and additional information on this script and its features. The Wiki is meant to be always up to date to the current state of the _master_ branch. Also check out the repository's _README_.
+Here we will present explanations and additional information on this script and its features. The Wiki is meant to be always up to date with the current state of the _master_ branch. Also check out the repository's _README_.
 
 ## Table of contents
 
