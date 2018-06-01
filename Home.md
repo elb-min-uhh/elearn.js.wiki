@@ -1,0 +1,35 @@
+# _elearn.js_ Wiki
+
+Here we will present explanations and additional information on this script and its features. The Wiki is meant to be always up to date to the current state of the _master_ branch. Also check out the repository's _README_.
+
+## Table of contents
+
+* [What is _elearn.js_?](#what-is-elearnjs)
+* [Why use _elearn.js_?](#why-use-elearnjs)
+* [atom-elearnjs](#atom-elearnjs)
+* [Usage and Explanations](#usage-and-explanations)
+
+## What is _elearn.js_?
+
+The elearn.js script is meant to simplify the creation of an information based Website presented as a digital paper. It can be used for higher education and Open Educational Ressources.
+
+## Why use _elearn.js_?
+
+This project focuses on simple presentation of information. It is Open Source ([license](https://github.com/elb-min-uhh/elearn.js#license)) and easy to write in HTML or Markdown (with our Atom-Package [atom-elearnjs](https://github.com/elb-min-uhh/atom-elearnjs/)). There are also extensions for simple inclusion of specific elements, like quiz or video elements:
+
+* [quiz.js](https://github.com/elb-min-uhh/quiz.js)
+* [elearnvideo.js](https://github.com/elb-min-uhh/elearnvideo.js)
+* [clickimage.js](https://github.com/elb-min-uhh/clickimage.js)
+* [timeslider.js](https://github.com/elb-min-uhh/timeslider.js)
+
+## _atom-elearnjs_
+
+For the editor [Atom](https://atom.io) there is the package
+[atom-elearnjs](https://github.com/elb-min-uhh/atom-elearnjs).
+This package converts Markdown files to HTML and PDF and is specifically
+designed to use _elearn.js_ for styling and interactive elements.
+Using it makes the creation of scripts more simple and faster.
+
+## Usage and Explanations
+
+_coming soon_
