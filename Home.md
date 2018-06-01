@@ -15,7 +15,7 @@ The elearn.js script is meant to simplify the creation of an information based W
 
 ## Why use _elearn.js_?
 
-This project focuses on simple presentation of information. It is Open Source ([license](https://github.com/elb-min-uhh/elearn.js#license)) and easy to write in HTML or Markdown (with our Atom-Package [atom-elearnjs](https://github.com/elb-min-uhh/atom-elearnjs/)). There are also extensions for simple inclusion of specific elements, like quiz or video elements:
+This project focuses on a simple presentation of information. It is Open Source ([license](https://github.com/elb-min-uhh/elearn.js#license)) and easy to write in HTML or Markdown (with our Atom-Package [atom-elearnjs](https://github.com/elb-min-uhh/atom-elearnjs/)). There are also extensions for simple inclusion of specific elements, like quiz or video elements:
 
 * [quiz.js](https://github.com/elb-min-uhh/quiz.js)
 * [elearnvideo.js](https://github.com/elb-min-uhh/elearnvideo.js)
