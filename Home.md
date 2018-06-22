@@ -2,11 +2,14 @@
 
 Here we will present explanations and additional information on this script and its features. The Wiki is meant to be always up to date with the current state of the _master_ branch. Also check out the repository's _README_.
 
+Most of this Wiki will be based on _HTML_, _JavaScript_ and _CSS_. Markdown is not supported by default. If you want to write Your file in Markdown check out [atom-elearnjs](#atom-elearnjs).
+
 ## Table of contents
 
 * [What is _elearn.js_?](#what-is-elearnjs)
 * [Why use _elearn.js_?](#why-use-elearnjs)
 * [atom-elearnjs](#atom-elearnjs)
+* [markdown-elearnjs](#markdown-elearnjs)
 * [Usage and Explanations](#usage-and-explanations)
 
 ## What is _elearn.js_?
