@@ -48,7 +48,7 @@ A HTML document should always contain a `<head>` and a `<body>`.
 In the `head` scripts and stylesheets are defined or loaded. This will define
 not only the style but also the behavior of the page. In the examples
 necessary scripts are already included. If you really want to use the extensions
-please check the [Extension section](#Extension-Usage).
+please check the [Extension section](#extension-usage).
 
 There are multiple `meta` elements in the `head` which can and should be
 changed. Most are filled with example `content`.
