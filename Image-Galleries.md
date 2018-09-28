@@ -3,6 +3,14 @@
 You can use simple *image galleries* in `elearn.js`. Those need to be written
 in Html.
 
+Image galleries will always have a *zoom* button in the top right, to
+create an window fitting overlay with the current image. The button will be
+visible, when the gallery is hovered or touched.
+
+Also images can be switching by touch swiping in addition to the arrow buttons.
+
+![Image Gallery](images/gallery_basic.png)
+
 This is the basic Html structure of galleries
 
 ```html
@@ -41,6 +49,8 @@ To add an image preview and navigation you can simply add `preview-nav` to the
 This will create a preview of four and a half images below the actual gallery.
 Clicking on one of the images will display it in the gallery.
 
+![Image Gallery with Preview](images/gallery_preview.png)
+
 ## Image Loop
 
 If you want to get back to the first image after the last one you can add the
@@ -75,6 +85,8 @@ You can cap the height of the images by settings a custom `max-height`.
 This way the actual image displayed will never be larger than `400px` in height.
 Smaller images might still shrink the gallery.
 
+![Image Gallery with max-height](images/gallery_max-height.png)
+
 ### Fixed-Size
 
 You can add the `fixed-size` class to the `div.slider` so that the gallery will
@@ -97,3 +109,5 @@ or for older versions of `elearn.js` you need to add the class to the `ul`:
   </ul>
 </div>
 ```
+
+![Image Gallery with fixed-size](images/gallery_fixed.png)

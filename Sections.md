@@ -80,6 +80,10 @@ These levels can be used for hierarchical structuring.
 These levels will be indented in the navigation overview and in the generated
 content overview.
 
+An example of a navigation overview:
+
+![Section Level Example](images/section_levels.png)
+
 ## Content Overview
 
 You can automatically generate a content overview inside your document.
@@ -89,7 +93,11 @@ Simply add the following code, where you want the overview to be.
 <div id="content-overview"></div>
 ```
 
-By default this will be a bulleted list. You can select a *block-theme* by
+By default this will be a bulleted list.
+
+![Section Overview Example](images/section_overview.png)
+
+You can select a *block-theme* by
 adding `class="kachel"`
 
 ```html
@@ -97,3 +105,5 @@ adding `class="kachel"`
 ```
 
 The *kachel* theme will display the section descriptions.
+
+![Section Kachel Example](images/section_overview_kachel.png)

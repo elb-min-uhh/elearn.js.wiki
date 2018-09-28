@@ -58,6 +58,8 @@ An `elearn.js` document supports an additional *back-button* left of the
 *toggle sections* button in the navigation bar.
 By default this button is disabled.
 
+![Back-Button Example](images/settings_back.png)
+
 The button can lead to different pages:
 
 * Types:
