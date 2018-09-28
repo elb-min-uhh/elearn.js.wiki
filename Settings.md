@@ -38,7 +38,7 @@ eLearnJS.setNavigationTitle("YOUR TITLE");
 
 ## Language
 
-If you only want to select you language you can insert the following
+If you only want to select a language you can insert the following
 
 ```js
 eLearnJS.setLanguage("en"); // for english
