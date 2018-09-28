@@ -39,8 +39,6 @@ If your are a developer check out [markdown-elearnjs](https://github.com/elb-min
 
 ## Usage and Explanations
 
-*work in progress*
-
 * [HTML-Document and language selection](HTML-Document) - include elearn.js in your HTML file
 * [Settings](Settings) - change `elearn.js` settings
 * [Sections and Content Overview](Sections) - usage of sections and content overview generation
