@@ -35,7 +35,7 @@ Using it makes the creation of scripts more simple and fast.
 
 ## _markdown-elearnjs_
 
-If your are a developer check out [markdown-elearnjs](https://github.com/elb-min-uhh/markdown-elearnjs). This node.js package is the core of _atom-elearnjs_. It is used for the actual markdown conversion. It offers simple functions to convert and extract everything necessary from the markdown code. This way you are able to build your own conversion tool and GUI without having to worry about the actual code conversion and _elearn.js_ specifics.
+If you are a developer, check out [markdown-elearnjs](https://github.com/elb-min-uhh/markdown-elearnjs). This node.js package is the core of _atom-elearnjs_. It is used for the actual markdown conversion. It offers simple functions to convert and extract everything necessary from the markdown code. This way you are able to build your own conversion tool and GUI without having to worry about the actual code conversion and _elearn.js_ specifics.
 
 ## Usage and Explanations
 
