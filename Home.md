@@ -42,6 +42,7 @@ If your are a developer check out [markdown-elearnjs](https://github.com/elb-min
 *work in progress*
 
 * [HTML-Document and language selection](HTML-Document) - include elearn.js in your HTML file
+* [Settings](Settings) - change `elearn.js` settings
 * [Sections and Content Overview](Sections) - usage of sections and content overview generation
 * [Image Galleries](Image-Galleries) - include image galleries
 * [Additional Elements](Additional-Elements) - additional elearn.js elements
