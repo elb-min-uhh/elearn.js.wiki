@@ -57,7 +57,7 @@ If you want to get back to the first image after the last one you can add the
 class `loop` to the `div.slider`.
 
 ```html
-<div class="slider preview-nav">
+<div class="slider loop">
   ...
 </div>
 ```
