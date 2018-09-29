@@ -65,6 +65,8 @@ class `loop` to the `div.slider`.
 This way the gallery automatically loops and thus links the last and the first
 image.
 
+The `preview-nav` will never loop, but it will always display the currently selected image. This might end in a really fast switch animation for a `loop` of a lot of images.
+
 ## Display Settings
 
 You can change the size calculations and size adaptions of image galleries.
