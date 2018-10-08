@@ -63,7 +63,15 @@ class `loop` to the `div.slider`.
 ```
 
 This way the gallery automatically loops and thus links the last and the first
-image.
+image. This loop will be seamless into the direction your gallery is moving.
+
+If you want your gallery to *jump* back to the first image or to the last,
+moving through all of the image in between, you can do so by using `back-loop`
+instead of `loop`. This way you will click on the right arrow on the last image
+and the gallery slides back to the beginning instead of to the right. This might
+be useful in tutorials or similar use cases, where you want the user to 
+recognize the end of the actual images. The back-jump works from start to end 
+as well as end to start.
 
 The `preview-nav` will never loop, but it will always display the currently selected image. This might end in a really fast switch animation for a `loop` of a lot of images.
 
