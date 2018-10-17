@@ -22,7 +22,8 @@ Example:
     </p>
 </blockquote>
 ```
-<!-- TODO add image -->
+
+![Task Block](images/additional_block_task.png)
 
 ### Hint
 
@@ -37,7 +38,8 @@ Example:
     </p>
 </blockquote>
 ```
-<!-- TODO add image -->
+
+![Hint Block](images/additional_block_hint.png)
 
 ### Links
 
@@ -52,7 +54,8 @@ Example:
     </p>
 </blockquote>
 ```
-<!-- TODO add image -->
+
+![Links Block](images/additional_block_links.png)
 
 ### Emphasize Heading
 
@@ -64,13 +67,18 @@ You can emphasize the first line in each `blockquote > p` by adding the class
     ...
 </blockquote>
 ```
-<!-- TODO add image -->
+
+![Emphasized Heading Block](images/additional_block_emph.png)
 
 ## Mouseover Blocks
 
 You can create simple mouseover blocks, which display a specific div whenever you hover the element (or touch on it on a touch device).
 
-<!-- TODO add image -->
+Normal:  
+![Mouseover Block](images/additional_hover_normal.png)
+
+Hovered:  
+![Mouseover Block Hovered](images/additional_hover_hovered.png)
 
 To create this element, use the following syntax:
 
@@ -97,7 +105,8 @@ This is an example with some
 </div>
 in the middle of the line.
 ```
-<!-- TODO add image -->
+
+![Mouseover Block Hovered Inline](images/additional_hover_inline.png)
 
 ### Custom Width
 
@@ -108,14 +117,18 @@ section width. To change this, you can add the class `full`:
 <div class="hover-info full">
     Information
     <div>
-        Additional content displayed on hover.
+        Additional content displayed on hover. With a Very long text.
     </div>
 </div>
 ```
 
 Adding this class the block can get up to 100% wide.
 
-<!-- TODO add image -->
+Without `.full`:  
+![Mouseover Block Hovered](images/additional_hover_not_full.png)
+
+With `.full`:  
+![Mouseover Block Hovered Full](images/additional_hover_full.png)
 
 You can further customize this by using the attributes `data-width` and
 `data-full-width`.
@@ -130,7 +143,7 @@ a width of e.g. `400px` and devices wider than that will use the `data-width`.
 You cannot use units here. Enter only an integer.  
 Example: `<div class="hover-info full" data-width="80%" data-full-width="400">`
 
-<!-- TODO add image -->
+![Mouseover Block Hovered Full](images/additional_hover_full_70.png)
 
 ## Display on Click or Hideables
 
@@ -169,7 +182,7 @@ values to save some character space:
 Multiboxes are box elements with multiple tabs. This might be useful for
 multiple translations of the same content or other things.
 
-<!-- TODO add image -->
+![Mouseover Block Hovered Full](images/additional_tabbed_box.png)
 
 ```html
 <div class="tabbed-box">
