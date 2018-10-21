@@ -92,9 +92,9 @@ included.
 It is recommended to use one of the example files linked above to not miss
 anything.
 
-## Manual Creation without _atom-elearnjs_
+## Manual Creation without _atom-elearnjs_ or _vsc-elearnjs_
 
-If you do not want to use the package _atom-elearnjs_ you can include
+If you do not want to use the package _atom-elearnjs_ or _vsc-elearnjs_ you can include
 _elearn.js_ in your `html` file directly. It is recommended to write all
 user changes in seperate files to not be overwritten by an _elearn.js_ update.
 So do not change the files _elearn.js_ and _elearn.css_.
@@ -106,9 +106,9 @@ file.
 
 ### Update an _elearn.js_ script manually
 
-The most simple way is to use a markdown file and the _atom-elearnjs_ package
-as described before. The _atom-elearnjs_ pacakge will always include the
-latest stable releases.
+The most simple way is to use a markdown file and the _atom-elearnjs_ or
+_vsc-elearnjs_ package as described before. The _atom-elearnjs_ and _vsc-elearnjs_
+packages will always include the latest stable releases.
 
 Updating a script manually needs a few more steps.
 1. Download the repository (as zip or clone)
