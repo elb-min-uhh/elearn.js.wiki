@@ -126,6 +126,16 @@ eLearnJS.setKeyNavigationEnabled(false); // disable keyboard navigation
 eLearnJS.generalSectionSwipeEnabled(false); // disable touch navigation
 ```
 
+### Block Progress with *quiz.js*
+
+You can set an option to block the section progress (moving to the next section)
+whenever there are unanswered *quiz.js* questions visible. This can be used
+to create a quiz with progression only after answering a question.
+
+```js
+eLearnJS.setBlockProgressIfQuestionsNotAnswered(true);
+```
+
 ### Progressbar
 
 To disable the progressbar use
