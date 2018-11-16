@@ -47,3 +47,8 @@ If you are a developer, check out [markdown-elearnjs](https://github.com/elb-min
 * [Image Galleries](Image-Galleries) - include image galleries
 * [Additional Elements](Additional-Elements) - additional elearn.js elements
 * [Useful Hints](Useful-Hints) - hints for beginners or troubleshooting for specific problems
+
+## Contributing - Technical Information
+
+* [General Information](General-Information) - general and administrative information
+* [Architecture](Architecture)
