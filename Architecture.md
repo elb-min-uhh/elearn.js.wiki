@@ -31,11 +31,10 @@ The script is structured into logical sections. There might be functions
 unsorted within.
 
 * Global Variables
-* `window.onPopState`
-* Document ready listener - this starts the script initialization
+* Window and Document listeners
 * Initializers - functions run once after loading
-* Localization - all functions necessary for localization
 * Basics - general functions not sorted into bigger sections
+* Localization - all functions necessary for localization
 * Back Button scripts
 * Section Scripts - functions for section navigation and general progress
 display
