@@ -18,7 +18,7 @@ sheet, fonts, a few images and the localization files sorted as follows
 
 ## Testing
 
-There are not automated tests for `elearn.js`. It was only tested via manual
+There are no automated tests for `elearn.js`. It was only tested via manual
 usage. If you want to implement automated tests, feel free to do so.
 
 ## Changes
