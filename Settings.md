@@ -2,7 +2,7 @@
 
 You can change specific default settings of `elearn.js`.
 To do so, you need to write additional JavaScript code.
-If you are using a conversion Plug-In for Markdown, check the `custom`
+If you are using one of our conversion Plug-Ins for Markdown, check the `custom`
 tag of the `meta` block described here 
 https://github.com/elb-min-uhh/markdown-elearnjs/wiki/Syntax-Extensions#meta-information.
 
