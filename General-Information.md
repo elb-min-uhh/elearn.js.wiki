@@ -30,8 +30,9 @@ of multiple names for the same function.
 ## Updating and Plug-Ins
 
 Internal versioning is done manually. The scripts versions are contained
-in the top comments of `elearn.js` and `elearn.css` as well as in the variables
-`eLearnJS.VERSION_NR` and `eLearnJS.VERSION_DATE` in `elearn.js` only.
+in the top comments of `elearn.js` and `elearn.scss` (recompile after
+change to `.css`) as well as in the variables `eLearnJS.VERSION_NR`
+and `eLearnJS.VERSION_DATE` in `elearn.js` only.
 
 ### Usual Workflow
 
