@@ -41,9 +41,14 @@ If you are a developer, check out [markdown-elearnjs](https://github.com/elb-min
 
 ## Usage and Explanations
 
-Please check the [repository README](https://github.com/elb-min-uhh/clickimage-generator#usage)
-on usage information.
+* [HTML-Document and language selection](HTML-Document) - include elearn.js in your HTML file
+* [Settings](Settings) - change `elearn.js` settings
+* [Sections and Content Overview](Sections) - usage of sections and content overview generation
+* [Image Galleries](Image-Galleries) - include image galleries
+* [Additional Elements](Additional-Elements) - additional elearn.js elements
+* [Useful Hints](Useful-Hints) - hints for beginners or troubleshooting for specific problems
 
 ## Contributing - Technical Information
 
-* [Structure](Structure)
+* [General Information](General-Information) - general and administrative information
+* [Architecture](Architecture)
